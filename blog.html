@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eduford</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- header section -->
+    <section class="sub-header">
+      <nav>
+        <a href="index.html"><img src="eduford_img/logo.png" /></a>
+        <div class="nav-links" id="navLinks">
+          <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="">HOME</a></li>
+            <li><a href="">ABOUT</a></li>
+            <li><a href="">COURSE</a></li>
+            <li><a href="">BLOG</a></li>
+            <li><a href="">CONTACT</a></li>
+          </ul>
+        </div>
+        <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+      </nav>
+
+      <h1>Our Certificate & Online Programs For 2025</h1>
+    </section>
+
+    <!-- Blog page content section -->
+    <section class="blog-content">
+      <div class="row">
+        <div class="blog-left">
+          <img src="eduford_img/certificate.jpg" />
+          <h2>Our Certificate & Online Programs For 2025</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt
+            vitae, dolorem deserunt quidem aspernatur architecto explicabo quod
+            corrupti tempora hic amet! Amet suscipit minus praesentium corporis
+            error beatae ut temporibus voluptate debitis perferendis, repellat
+            voluptatem doloribus quaerat numquam laboriosam? Voluptate sequi
+            repellendus deleniti, accusantium ipsam libero qui eum architecto
+            odit.
+          </p>
+          <br>
+            <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt
+            vitae, dolorem deserunt quidem aspernatur architecto explicabo quod
+            corrupti tempora hic amet! Amet suscipit minus praesentium corporis
+            error beatae ut temporibus voluptate debitis perferendis, repellat
+            voluptatem doloribus quaerat numquam laboriosam? Voluptate sequi
+            repellendus deleniti, accusantium ipsam libero qui eum architecto
+            odit.
+          </p>
+          <br>
+            <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt
+            vitae, dolorem deserunt quidem aspernatur architecto explicabo quod
+            corrupti tempora hic amet! Amet suscipit minus praesentium corporis
+            error beatae ut temporibus voluptate debitis perferendis, repellat
+            voluptatem doloribus quaerat numquam laboriosam? Voluptate sequi
+            repellendus deleniti, accusantium ipsam libero qui eum architecto
+            odit.
+          </p>
+          <br>
+            <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt
+            vitae, dolorem deserunt quidem aspernatur architecto explicabo quod
+            corrupti tempora hic amet! Amet suscipit minus praesentium corporis
+            error beatae ut temporibus voluptate debitis perferendis, repellat
+            voluptatem doloribus quaerat numquam laboriosam? Voluptate sequi
+            repellendus deleniti, accusantium ipsam libero qui eum architecto
+            odit.
+          </p>
+
+          <div class="comment-box">
+            <h3>leave a comment</h3>
+            <form class="comment-form">
+              <input type="text" placeholder="Enter Name">
+              <input type="email" placeholder="Enter Email">
+              <textarea rows="5" placeholder="Your Comment"></textarea>
+              <button type="submit" class="hero-btn red-btn">POST COMMENT</button>
+            </form>
+          </div>
+
+
+
+        </div>
+        <div class="blog-right">
+          <h3>Post categories</h3>
+          <div>
+            <span>Business anlaytics</span>
+            <span>21</span>
+          </div>
+          <div>
+            <span>Data Sceince</span>
+            <span>28</span>
+          </div>
+          <div>
+            <span>machine Learning</span>
+            <span>15</span>
+          </div>
+          <div>
+            <span>Computer Sceince</span>
+            <span>34</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer section-->
+    <section class="footer">
+      <h4>About Us</h4>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt,
+        distinctio, ad cum illum architecto, <br />
+        itaque unde minima tenetur quod voluptas a! Laudantium tempora illo
+        atque voluptas.
+      </p>
+      <div class="icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin"></i>
+      </div>
+      <p>Made With <i class="fa-regular fa-heart"></i> Abdalla Comput</p>
+    </section>
+
+    <!-- ---------Javascript for menu toggle------------------- -->
+    <script>
+      var navLinks = document.getElementById("navLinks");
+
+      function showMenu() {
+        navLinks.style.right = "0";
+      }
+      function hideMenu() {
+        navLinks.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>
